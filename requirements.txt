@@ -14,5 +14,5 @@ python-docx>=0.8.11
 pillow>=13.0.0
 anyio>=4.16.0
 certifi>=2026.11.20
-idna>=3.21
+idna>=3.22
 h11>=0.16.0
